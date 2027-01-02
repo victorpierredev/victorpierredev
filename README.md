@@ -9,7 +9,7 @@
 
 ### 📝 My most recent blog posts
 
-- [2026 - Retrospective](https://victorpierre.dev/blog/2026-retrospective/) (1 day ago)
+- [2026 - Retrospective](https://victorpierre.dev/blog/2026-retrospective/) (2 days ago)
 - [Let AI Explain the Code, Not Review It](https://victorpierre.dev/blog/reviewing-code-with-ai/) (1 week ago)
 - [Three Ways to Make Go Handlers Idempotent](https://victorpierre.dev/blog/idempotent-go-handlers/) (2 months ago)
 - [Code Comprehension in the Age of AI](https://victorpierre.dev/blog/code-comprehension-in-the-age-of-ai/) (4 months ago)
